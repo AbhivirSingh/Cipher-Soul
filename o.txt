@@ -1,0 +1,6 @@
+Analyzing privacy_vault...                                      
+
+   info - Missing an 'await' for the 'Future' computed by this expression - lib\ui\audio_player_screen.dart:103:29 - unawaited_futures
+   info - Unnecessary use of double quotes - lib\ui\audio_player_screen.dart:114:12 - prefer_single_quotes
+   info - Missing an 'await' for the 'Future' computed by this expression - lib\ui\audio_recorder_screen.dart:66:9 - unawaited_futures
+

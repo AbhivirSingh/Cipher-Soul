@@ -1,0 +1,11 @@
+Analyzing privacy_vault...                                      
+
+  error - Undefined name 'Uint8List' - lib\core\services\encryption_service.dart:23:24 - undefined_identifier
+  error - The method 'Uint8List' isn't defined for the type 'EncryptionService' - lib\core\services\encryption_service.dart:42:21 - undefined_method
+  error - Undefined name 'Uint8List' - lib\core\services\encryption_service.dart:63:27 - undefined_identifier
+  error - Undefined name 'Uint8List' - lib\core\services\encryption_service.dart:64:41 - undefined_identifier
+   info - Sort directive sections alphabetically - lib\logic\diary_provider.dart:5:1 - directives_ordering
+warning - The value of the local variable 'directory' isn't used - lib\logic\diary_provider.dart:26:13 - unused_local_variable
+   info - Don't invoke 'print' in production code - lib\logic\diary_provider.dart:62:7 - avoid_print
+warning - The value of the local variable 'directory' isn't used - lib\logic\diary_provider.dart:79:11 - unused_local_variable
+
