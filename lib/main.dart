@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import 'core/services/auth_service.dart';
-import 'core/theme.dart';
-import 'logic/auth_provider.dart';
-import 'logic/diary_provider.dart';
-import 'ui/auth_gate.dart';
+import 'core/theme/app_theme.dart';
+import 'features/auth/providers/auth_provider.dart';
+import 'features/auth/splash_screen.dart';
+import 'features/notes/providers/diary_provider.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -33,9 +33,9 @@ class PrivacyVaultApp extends StatelessWidget {
       ],
       child: MaterialApp(
         title: 'Privacy Vault',
-        theme: AppTheme.darkTheme,
+        theme: buildAppTheme(),
         debugShowCheckedModeBanner: false,
-        home: const AuthGate(),
+        home: const SplashScreen(),
       ),
     );
   }

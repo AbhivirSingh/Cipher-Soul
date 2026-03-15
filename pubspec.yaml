@@ -19,6 +19,10 @@ dependencies:
   permission_handler: ^12.0.1
   provider: ^6.1.5+1
   record: ^6.2.0
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  bip39: ^1.0.6
 
 dev_dependencies:
   flutter_test:
@@ -27,3 +31,9 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+  assets:
+    - assets/images/cosmic_bg.png
+    - assets/images/padlock_3d.png
+    - assets/images/night_sky_bg.png
+    - assets/images/glowing_orb.png

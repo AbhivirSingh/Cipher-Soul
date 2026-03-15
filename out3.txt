@@ -1,5 +1,0 @@
-Analyzing privacy_vault...                                      
-
-  error - The named parameter 'options' isn't defined - lib\core\services\auth_service.dart:55:9 - undefined_named_parameter
-  error - The name 'AuthenticationOptions' isn't a class - lib\core\services\auth_service.dart:55:24 - creation_with_non_type
-

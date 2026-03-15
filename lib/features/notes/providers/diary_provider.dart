@@ -4,8 +4,8 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'package:path_provider/path_provider.dart';
 
-import '../core/services/encryption_service.dart';
-import '../data/diary_model.dart';
+import '../../../core/services/encryption_service.dart';
+import '../../../data/diary_model.dart';
 
 class DiaryProvider extends ChangeNotifier {
   final EncryptionService _encryptionService = EncryptionService();

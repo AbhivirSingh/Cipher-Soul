@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../logic/auth_provider.dart';
-import 'biometric_screen.dart';
-import 'dashboard_screen.dart';
+import 'providers/auth_provider.dart';
+import 'login_screen.dart';
+import '../home/home_screen.dart';
 import 'signup_screen.dart';
 
 class AuthGate extends StatelessWidget {
@@ -23,10 +23,10 @@ class AuthGate extends StatelessWidget {
             currentScreen = const SignupScreen();
             break;
           case AuthState.needsBiometric:
-            currentScreen = const BiometricScreen();
+            currentScreen = const LoginScreen();
             break;
           case AuthState.authenticated:
-            currentScreen = const DashboardScreen();
+            currentScreen = const HomeScreen();
             break;
           case AuthState.error:
             currentScreen = _buildErrorScreen(

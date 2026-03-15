@@ -1,4 +1,0 @@
-Analyzing privacy_vault...                                      
-
-   info - Missing an 'await' for the 'Future' computed by this expression - lib\ui\dashboard_screen.dart:150:41 - unawaited_futures
-
